@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Taquería El Buen Sabor en Cd. Victoria — Tacos al pastor, Bistec, Gringas y más. Menú, ubicación y contacto.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taquería El Buen Sabor | Cd. Victoria</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-pepper-hot"></i> El Buen Sabor
+            </div>
+            <nav aria-label="Menú principal">
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
+                    <li><a href="#contacto" class="btn-highlight">Contacto</a></li>
+                </ul>
+                <div class="header-actions">
+                    <div class="cart-toggle" role="button" tabindex="0" aria-label="Abrir carrito">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" aria-hidden="true">0</span>
+                    </div>
+                    <div class="hamburger" role="button" tabindex="0" aria-label="Abrir menú">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">¡El verdadero sabor de Victoria!</span>
+            <h1>Tacos con Tradición</h1>
+            <p>Ingredientes frescos, tortillas hechas a mano y la mejor salsa de la ciudad.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn btn-primary">Ver Menú</a>
+                <a href="#ubicacion" class="btn btn-outline">¿Cómo llegar?</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrito de pedidos -->
+    <aside class="cart-panel" aria-hidden="true">
+        <div class="cart-header">
+            <h3>Tu Pedido</h3>
+            <button class="cart-close" aria-label="Cerrar carrito">&times;</button>
+        </div>
+        <ul class="cart-items">
+            <!-- Items dinámicos -->
+        </ul>
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <span>Total</span>
+                <strong class="cart-total">$0 MXN</strong>
+            </div>
+            <div class="cart-actions">
+                <button class="btn btn-outline cart-clear">Vaciar</button>
+                <button class="btn btn-primary cart-checkout">Pagar</button>
+            </div>
+        </div>
+    </aside>
+
+    <section id="menu" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestras Especialidades</h2>
+                <p>Lo que nos hace únicos</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-card" data-name="Tacos al Pastor" data-price="15">
+                    <div class="card-image">
+                        <img src="image/Tacos_De_Pastor.jpg" alt="Tacos al Pastor">
+                    </div>
+                    <div class="card-info">
+                        <h3>Tacos al Pastor</h3>
+                        <p>Marinado tradicional, piña asada, cilantro y cebolla.</p>
+                        <div class="card-footer">
+                            <span class="price">$15 MXN</span>
+                            <button class="btn-small"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-name="Bistec Especial" data-price="22">
+                    <div class="card-image">
+                        <img src="image/Tacos_De_Bistec.jpeg" alt="Bistec Especial">
+                    </div>
+                    <div class="card-info">
+                        <h3>Bistec Especial</h3>
+                        <p>Carne de primera calidad con costra de queso.</p>
+                        <div class="card-footer">
+                            <span class="price">$22 MXN</span>
+                            <button class="btn-small"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-name="Gringas" data-price="45">
+                    <div class="card-image">
+                        <img src="image/Gringa.webp" alt="Gringas">
+                    </div>
+                    <div class="card-info">
+                        <h3>Gringas</h3>
+                        <p>Doble tortilla de harina, mucho queso y carne al gusto.</p>
+                        <div class="card-footer">
+                            <span class="price">$45 MXN</span>
+                            <button class="btn-small"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="section bg-dark">
+        <div class="container">
+            <div class="section-header text-white">
+                <h2>Galería</h2>
+                <p>Un vistazo a nuestro local</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item item-1" role="img" aria-label="Interior del local"></div>
+                <div class="gallery-item item-2" role="img" aria-label="Tacos al pastor"></div>
+                <div class="gallery-item item-3" role="img" aria-label="Preparación en cocina"></div>
+                <div class="gallery-item item-4" role="img" aria-label="Clientes disfrutando"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion" class="section">
+        <div class="container split-screen">
+            <div class="contact-details">
+                <h2>Visítanos</h2>
+                <p>Estamos listos para atenderte.</p>
+                
+                <div class="info-box">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Dirección</h4>
+                        <p>Calle Ficticia 123, Centro, Cd. Victoria</p>
+                    </div>
+                </div>
+                
+                <div class="info-box">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Horario</h4>
+                        <p>Lun - Dom: 6:00 PM - 12:00 AM</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Pedidos</h4>
+                        <p>(834) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-wrapper">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58364.55073995893!2d-99.155!3d23.736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x867951230c1d2e13%3A0x600661242312!2sCd%20Victoria%2C%20Tamps.!5e0!3m2!1ses!2smx!4v1612345678901!5m2!1ses!2smx" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    title="Mapa — Taquería El Buen Sabor"
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Taquería El Buen Sabor | <small>Desarrollado por Edher Abundis</small></p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
